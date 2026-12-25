@@ -6,7 +6,7 @@ Consistent PvE keybind layouts, universal macros, and ready-to-import **Myslot**
 
 ![Nem WoW Forever Keybinds cover showing the PvE keybind and macro workbooks](images/cover.png)
 
-*Every class shares the same 70-slot PvE muscle-memory skeleton as [Nem WoW Keybinds (Retail)](https://github.com/Nemreaper/Nem-WoW-Keybinds), adapted for WoW Forever `1.60.1` abilities, classic stance and form bonus bars, totems, seals, blessings, curses, and proven utility/healer downranks.*
+*Every class shares the same 70-row PvE muscle-memory skeleton (70 rows: 52 cover the 60 main action-bar slots (F-key rows hold three each), 6 are Shift variants that share a base button, and 12 are native bindings or placeholders) as [Nem WoW Keybinds (Retail)](https://github.com/Nemreaper/Nem-WoW-Keybinds), adapted for WoW Forever `1.60.1` abilities, classic stance and form bonus bars, totems, seals, blessings, curses, and proven utility/healer downranks.*
 
 ## What is included
 
@@ -15,7 +15,7 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 | File / Folder | Contents |
 |---|---|
 | [Nem Keybinds - PvE.xlsx](Nem%20Keybinds%20-%20PvE.xlsx) | PvE keybind layouts for all 9 classes / 28 profiles (`Warrior` through `Shaman`), `Binds` overview, and `PvE Macros` quick reference. |
-| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro master across all 9 class tabs and `Shared Macros`. |
+| [Nem Macros - PvE.xlsx](Nem%20Macros%20-%20PvE.xlsx) | Full PvE macro master across all 9 class tabs and `Shared Macros`, with a third column labeling `Character` (`<= 30` per class) vs `General` pool macros. |
 | [Myslot-Imports/PvE/](Myslot-Imports/PvE) | 28 ready-to-import PvE Myslot profiles (3 specs per class, with Druid split into Balance, Feral Cat, Feral Bear, and Restoration). |
 
 ## How to import with Myslot
@@ -55,8 +55,9 @@ Download the complete bundle from the [latest GitHub release](https://github.com
 
 ## Verification and community testing
 
-- **DB2-verified (`1.60.1.71542`) & Rules 1–12 hardened:** Every spell and item ID in this release (`1,814` live-learnable spells, `0` guessed IDs, `0` empty bar slots across `1,804` placements) is verified directly against WoW Forever `1.60.1.71542` game data with `25/25` automated compiler, integrity, and `RuleAudit` checks passing (`0` violations across all 9 classes / 28 profiles): long-duration buffs stay strictly on `Y`/`H`/`B` & `Alt+1`–`Alt+6`, `T`/`G`/`V` obeys vertical-column icon alignment, major/defensive cooldowns never hide behind Shift while zero-CD spells stay inside shared Shift macros, `` ` `` / `` Shift+` `` icons stay separate and `?`-free, optional talents use fixed-icon macros (`0` silent empty direct-talent slots), and macros have zero redundant fallbacks.
-- **Community-tested v1.0:** I do not currently have max-level WoW Forever characters for live in-game verification across every class. If you spot a live import quirk, missing rank, or tuning tweak on your main, please report it via [GitHub Issues](https://github.com/Nemreaper/Nem-WoW-Forever-Keybinds/issues) or [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P).
+- **DB2-verified (`1.60.1.71542`) & Rules 1–12 hardened:** Every spell and item ID in this release (`1,814` verified class, pet, racial, and utility spells cross-checked against all `5,257` live-learnable Forever `1.60.1.71542` DB2 spells; `0` guessed IDs; `0` empty main-bar slots across `60` main action-bar slots per spec and `1,873` reported placements — `1,804` main/Alt slots plus `69` bonus-bar overrides) is verified directly against WoW Forever `1.60.1.71542` game data with `100%` of automated compiler, integrity, styling, extractor, and `RuleAudit` checks passing (`0` violations across all 9 classes / 28 profiles): long-duration buffs stay strictly on `Y`/`H`/`B` & `Alt+1`–`Alt+6`, `T`/`G`/`V` obeys vertical-column icon alignment, major/defensive cooldowns never hide behind Shift while zero-CD spells stay inside shared Shift macros, `` ` `` / `` Shift+` `` icons stay separate and `?`-free, optional talents use fixed-icon macros (`0` silent empty direct-talent slots), and macros have zero redundant fallbacks.
+- **Fleet build note:** This keybind repository targets WoW Forever DB2 build `1.60.1.71542` (whereas sibling Forever alert addons currently pin `1.60.1.70888`; future manifest bumps will align the fleet to a single Forever build).
+- **Community-tested v1.0.1:** I do not currently have max-level WoW Forever characters for live in-game verification across every class. If you spot a live import quirk, missing rank, or tuning tweak on your main, please report it via [GitHub Issues](https://github.com/Nemreaper/Nem-WoW-Forever-Keybinds/issues) or [Nem's Nexus Discord](https://discord.gg/jCp23AmQ6P).
 
 ## More Nem projects
 
